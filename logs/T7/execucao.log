@@ -1,0 +1,6 @@
+2026-12-01T16:32:09.381091 === T7: Pacote repetido (2 cópias idênticas a R1) | run_id=T7-20261201-163209
+2026-12-01T16:32:10.390418 receptores iniciados: ['C', 'R1', 'R2']
+2026-12-01T16:32:10.391067 sensor iniciado (--intervalo 2.0 --modo-repetido)
+2026-12-01T16:32:10.423783 sensor terminou
+2026-12-01T16:32:10.423832 aguardando 6.0s para pacotes pendentes
+2026-12-01T16:32:17.069664 todos os nós encerrados

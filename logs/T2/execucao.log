@@ -1,0 +1,6 @@
+2026-12-01T16:28:44.541069 === T2: Dois caminhos (6 nós) | run_id=T2-20261201-162844
+2026-12-01T16:28:45.558556 receptores iniciados: ['C', 'R1', 'R2', 'R3', 'R4']
+2026-12-01T16:28:45.559194 sensor iniciado (--intervalo 2.0 --leituras 10)
+2026-12-01T16:29:05.604312 sensor terminou
+2026-12-01T16:29:05.604375 aguardando 6.0s para pacotes pendentes
+2026-12-01T16:29:12.926473 todos os nós encerrados

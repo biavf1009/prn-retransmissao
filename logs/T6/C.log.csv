@@ -1,0 +1,3 @@
+run_id,horario,no,origem,sequencia,remetente,proximo,ttl,acao,detalhe
+T6-20261201-163141,2026-12-01T16:31:41.108707,C,,,,,,NO_INICIADO,porta=5005
+T6-20261201-163141,2026-12-01T16:32:09.348739,C,,,,,,NO_ENCERRADO,

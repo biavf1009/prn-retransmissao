@@ -1,0 +1,6 @@
+2026-12-01T16:28:16.733404 === T1: Um caminho (S R1 R2 C) | run_id=T1-20261201-162816
+2026-12-01T16:28:17.742567 receptores iniciados: ['C', 'R1', 'R2']
+2026-12-01T16:28:17.743580 sensor iniciado (--intervalo 2.0 --leituras 10)
+2026-12-01T16:28:37.796512 sensor terminou
+2026-12-01T16:28:37.796577 aguardando 6.0s para pacotes pendentes
+2026-12-01T16:28:44.539211 todos os nós encerrados

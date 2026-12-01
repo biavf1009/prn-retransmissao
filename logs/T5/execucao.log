@@ -1,0 +1,10 @@
+2026-12-01T16:30:51.665681 === T5: Dois caminhos interrompidos (R2 e R4) | run_id=T5-20261201-163051
+2026-12-01T16:30:52.667183 receptores iniciados: ['C', 'R1', 'R2', 'R3', 'R4']
+2026-12-01T16:30:52.667841 sensor iniciado (--intervalo 2.0 --leituras 20 --pausar-apos 10)
+2026-12-01T16:31:10.706297 sensor pausado após enviar as duas cópias da leitura 10
+2026-12-01T16:31:14.020978 INTERRUPCAO: nó R2 desligado (após leitura 10)
+2026-12-01T16:31:14.335705 INTERRUPCAO: nó R4 desligado (após leitura 10)
+2026-12-01T16:31:14.335884 sensor retomado a partir da leitura 11
+2026-12-01T16:31:34.511925 sensor terminou
+2026-12-01T16:31:34.511986 aguardando 6.0s para pacotes pendentes
+2026-12-01T16:31:41.054366 todos os nós encerrados

@@ -1,0 +1,6 @@
+2026-12-01T16:31:41.055950 === T6: TTL inicial 2 (insuficiente) | run_id=T6-20261201-163141
+2026-12-01T16:31:42.070401 receptores iniciados: ['C', 'R1', 'R2', 'R3', 'R4']
+2026-12-01T16:31:42.071065 sensor iniciado (--intervalo 2.0 --ttl-inicial 2 --leituras 10)
+2026-12-01T16:32:02.107142 sensor terminou
+2026-12-01T16:32:02.107221 aguardando 6.0s para pacotes pendentes
+2026-12-01T16:32:09.379520 todos os nós encerrados

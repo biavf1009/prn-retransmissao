@@ -1,0 +1,9 @@
+2026-12-01T16:29:12.928224 === T3: Falha de R1 | run_id=T3-20261201-162912
+2026-12-01T16:29:13.942405 receptores iniciados: ['C', 'R1', 'R2', 'R3', 'R4']
+2026-12-01T16:29:13.943006 sensor iniciado (--intervalo 2.0 --leituras 20 --pausar-apos 10)
+2026-12-01T16:29:31.988838 sensor pausado após enviar as duas cópias da leitura 10
+2026-12-01T16:29:35.304173 INTERRUPCAO: nó R1 desligado (após leitura 10)
+2026-12-01T16:29:35.304369 sensor retomado a partir da leitura 11
+2026-12-01T16:29:55.388529 sensor terminou
+2026-12-01T16:29:55.388580 aguardando 6.0s para pacotes pendentes
+2026-12-01T16:30:02.144431 todos os nós encerrados
